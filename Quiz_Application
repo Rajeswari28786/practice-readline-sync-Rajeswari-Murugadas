@@ -1,0 +1,23 @@
+const readline = require('readline-sync');
+let userName = readline.question("What is your name? ");
+console.log(`Hello, ${userName}! Welcome to the Quiz.\n`);
+
+let answer1 = readline.question("1. What is the data type that represents textual value? ");
+
+let answer2 = readline.questionInt("2. What is 6 + 3? ");
+
+let answer3 = readline.question("3. What is the data type that represents numerical value? ");
+
+let answer4 = readline.question("4. What data type is the value false? ");
+
+let answer5 = readline.question("5. What is the data type that represents large integers? ");
+
+// Print answers back to user
+console.log("\n--- Your Answers ---");
+console.log(`1. ${answer1}`);
+console.log(`2. ${answer2}`);
+console.log(`3. ${answer3}`);
+console.log(`4. ${answer4}`);
+console.log(`5. ${answer5}`);
+
+console.log("\nThanks for taking the quiz!");
